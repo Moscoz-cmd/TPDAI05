@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Buscador de Pokémon</h1>
+    <form id="pokemon-form">
+        <input type="text" id="pokemon-input" placeholder="Nombre del Pokémon" required>
+        <button type="submit">Buscar</button>
+    </form>
+    <div id="loading" style="display:none;">Cargando...</div>
+    <div id="pokemon-data"></div>
+    <div id="error-message" style="color:red;"></div>
+    <script src="app.js"></script>
+</body>
+</html>

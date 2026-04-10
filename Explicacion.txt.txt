@@ -1,0 +1,8 @@
+¿Cómo dedujeron la estructura de las URLs?
+desde la documentación oficial de la PokéAPI y observando patrones (por ejemplo: /pokemon/{nombre} o /pokemon/{id}).
+
+¿Qué devuelve cada endpoint?
+Devuelve datos en formato JSON con información del recurso solicitado (Pokémon, tipo, lista, etc.).
+
+¿Qué ocurre ante un error?
+La API responde con un código HTTP (como 404) y un mensaje indicando que el recurso no existe.

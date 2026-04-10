@@ -1,0 +1,115 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f8f8;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color: #2c3e50;
+    text-align: center;
+    margin-top: 40px;
+    font-size: 2.2rem;
+}
+
+form#pokemon-form {
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+}
+
+#pokemon-input {
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px 0 0 5px;
+    width: 220px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+#pokemon-input:focus {
+    border-color: #0074d9;
+}
+
+button[type="submit"] {
+    padding: 10px 20px;
+    border: none;
+    background-color: #0074d9;
+    color: #fff;
+    border-radius: 0 5px 5px 0;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button[type="submit"]:hover {
+    background-color: #005fa3;
+}
+
+#loading {
+    display: block;
+    margin: 20px auto;
+    text-align: center;
+    font-size: 1.1rem;
+    color: #ff9200;
+    animation: blink 1s linear infinite;
+}
+
+@keyframes blink {
+    50% { opacity: 0.4; }
+}
+
+#error-message {
+    color: #e74c3c;
+    text-align: center;
+    margin-top: 15px;
+    font-size: 1.1rem;
+}
+
+#pokemon-data {
+    max-width: 320px;
+    margin: 35px auto 0 auto;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 6px 24px rgba(44,62,80,0.08);
+    padding: 24px 20px;
+    color: #222a38;
+    font-size: 1.05rem;
+    text-align: center;
+}
+
+#pokemon-data img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.pokemon-types {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 9px;
+}
+
+.pokemon-type {
+    background: #efefef;
+    border-radius: 11px;
+    padding: 4px 16px;
+    font-size: 0.93em;
+    font-weight: bold;
+    text-transform: capitalize;
+    color: #385eab;
+    border: 1px solid #c7d0e3;
+    display: inline-block;
+}
+
+.pokemon-info-group {
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+.pokemon-label {
+    font-weight: bold;
+}
